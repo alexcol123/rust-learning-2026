@@ -1,0 +1,7 @@
+[package]
+name = "rust-notes"
+version = "0.1.0"
+edition = "2021"
+
+# Each file in src/bin/ becomes a runnable binary
+# Run with: cargo run --bin 01-heaps-and-stacks
